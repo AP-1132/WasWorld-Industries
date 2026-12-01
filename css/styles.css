@@ -59,6 +59,28 @@ p {
   /* background-color: aqua; */
 }
 
+.wrapper-about {
+  width: 80%;
+  max-width: 1920px;
+  height: 100%;
+  margin: 0 auto;
+  background-image: url("../assets/screens/corn-popper/cornpopper-farmBackground.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* background-color: aqua; */
+}
+
+.about-main{
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("../assets/screens/corn-popper/cornpopper-farmBackground.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
 header {
   background-color: var(--blackTransparent);
   height: 8vh;
@@ -442,6 +464,8 @@ header nav .links a:hover {
   background-repeat: no-repeat;
 }
 
+
+
 footer {
   height: 8vh;
   min-height: 60px;
@@ -470,6 +494,10 @@ footer .wrapper {
   display: flex;
   align-items: center;
   justify-content: space-between;
+}
+
+.about{
+  color: var(--white);
 }
 
 footer .links a {
