@@ -499,6 +499,7 @@ footer .wrapper {
 
 .about{
   color: var(--white);
+  padding-top: 120px;
 }
 
 footer .links a {
