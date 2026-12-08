@@ -30,7 +30,7 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js
 "
       defer
     ></script>
-    <script src="app/app.js" defer></script>
+    <script src="app/app.js" type="module" defer></script>
   </head>
   <header>
     <div class="wrapper">
@@ -144,79 +144,45 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js
         </ul>
       </div>
     </section>
-
-    <!-- <section class="hero-screen">
-      <div class="wrapper">
-        <div class="hero">
-          <img
-            class="hero-logo"
-            src="assets/logos/cornpopper/cornpopper-logo.png"
-            alt="Corn Popper logo"
-          />
-          <div class="hero-subtitle">
-            You like popcorn? Well, then get to poppin!
-          </div>
-          <a
-            href="https://wasworldindustries.itch.io/the-corn-popper"
-            target="_blank"
-            class="hero-button"
-          >
-            Play Now
-          </a>
-        </div>
-      </div>
-    </section> -->
     <section class="games-screen" id="games">
       <div class="wrapper">
         <h2 class="games-title">WasWorld Games</h2>
 
         <div class="games-container">
-          <a
-            href="https://wasworldindustries.itch.io/ghools-gunkheads"
-            target="_blank"
-          >
-            <div class="game-card" id="gools-and-gunkheads">
+          <a href="#">
+            <div class="game-card" id="gools-and-gunkheads" data-game="ghools">
               <div class="game-thumb"></div>
               <div class="game-logo"></div>
             </div>
           </a>
 
-          <a
-            href="https://wasworldindustries.itch.io/the-corn-popper"
-            target="_blank"
-          >
-            <div class="game-card" id="corn-popper">
+          <a href="#">
+            <div class="game-card" id="corn-popper" data-game="cornpopper">
               <div class="game-thumb"></div>
               <div class="game-logo"></div>
             </div>
           </a>
 
-          <a
-            href="https://wasworldindustries.itch.io/travellin-sweet"
-            target="_blank"
-            id="travellin-sweet-link"
-          >
-            <div class="game-card" id="travellin-sweet">
+          <a href="#" id="travellin-sweet-link">
+            <div
+              class="game-card"
+              id="travellin-sweet"
+              data-game="travellinSweet"
+            >
               <div class="game-thumb"></div>
               <div class="game-logo"></div>
             </div>
           </a>
 
-          <a
-            href="https://wasworldindustries.itch.io/hands-of-fake"
-            target="_blank"
-          >
-            <div class="game-card" id="hands-of-fake">
+          <a href="#">
+            <div class="game-card" id="hands-of-fake" data-game="handsOfFake">
               <div class="game-thumb"></div>
               <div class="game-logo"></div>
             </div>
           </a>
 
-          <a
-            href="https://wasworldindustries.itch.io/love-and-gummy-bears"
-            target="_blank"
-          >
-            <div class="game-card" id="space-gummy">
+          <a href="#">
+            <div class="game-card" id="space-gummy" data-game="spaceGummyBears">
               <div class="game-thumb"></div>
               <div class="game-logo"></div>
             </div>
@@ -224,6 +190,26 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js
         </div>
       </div>
     </section>
+    <dialog id="game-modal">
+      <button id="close-modal">X</button>
+
+      <div class="modal-header">
+        <img id="game-modal-logo" src="" alt="Game Logo" />
+      </div>
+      <div class="modal-body">
+        <div id="modal-screens" class="screens-container"></div>
+
+        <div class="modal-info">
+          <div class="modal-text">
+            <div id="modal-description"></div>
+            <ul id="modal-credits"></ul>
+          </div>
+          <a id="modal-play-btn" href="#" class="play-button" target="_blank"
+            >PLAY NOW</a
+          >
+        </div>
+      </div>
+    </dialog>
   </body>
 
   <footer>

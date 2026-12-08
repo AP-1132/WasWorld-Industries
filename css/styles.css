@@ -64,10 +64,6 @@ p {
   max-width: 1920px;
   height: 100%;
   margin: 0 auto;
-  background-image: url("../assets/screens/corn-popper/cornpopper-farmBackground.webp");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
 
   /* background-color: aqua; */
 }
@@ -572,7 +568,147 @@ footer .links a:hover {
   transform: none;
 }
 
+/* modal styling */
+
+body:has(#game-modal[open]) {
+  overflow: hidden;
+}
+
+#game-modal {
+  background-color: var(--blackTransparent);
+  color: var(--white);
+  border: none;
+  border-radius: 50px;
+  padding: 3rem;
+  width: 85%;
+  max-width: 1100px;
+  max-height: 90vh;
+  overflow-x: hidden;
+  overflow-y: auto;
+  margin: auto;
+  position: relative;
+}
+
+#game-modal::backdrop {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+#close-modal {
+  position: absolute;
+  top: 24px;
+  right: 32px;
+  background: none;
+  border: none;
+  color: var(--pink);
+  font-size: 3rem;
+  font-weight: bold;
+  line-height: 1;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+}
+
+#close-modal:hover {
+  transform: scale(1.1);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 130px;
+  margin-bottom: 2rem;
+}
+
+#game-modal-logo {
+  width: 100%;
+  height: 100%;
+  max-width: 420px;
+  max-height: 130px;
+  object-fit: contain;
+  display: block;
+}
+
+.modal-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: stretch;
+}
+
+.screens-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: center;
+  gap: 12px;
+}
+
+.media-video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: none;
+  border-radius: 16px;
+}
+
+.media-img {
+  width: calc(50% - 6px);
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.modal-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: "Quantico", sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+#modal-credits {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0;
+  font-family: "Quantico", sans-serif;
+}
+
+#modal-credits li {
+  margin-bottom: 4px;
+}
+
+.play-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+  margin-top: 1.5rem;
+  text-decoration: none;
+  width: 220px;
+  height: 60px;
+  background-color: var(--black);
+  border-radius: 50px;
+  color: var(--white);
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  border: 4px solid var(--pink);
+  font-family: "Londrina Solid", sans-serif;
+  transition: all 0.2s ease-in-out;
+}
+
+.play-button:hover {
+  background-color: var(--pink);
+  cursor: pointer;
+}
+
 /* media queries */
+
+@media only screen and (max-width: 900px) {
+  .modal-body {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
 
 @media only screen and (max-width: 600px) {
   .mobile-nav {
@@ -726,6 +862,38 @@ footer .links a:hover {
     height: 20%;
     min-height: 135px;
     max-height: 145px;
+  }
+
+  #game-modal {
+    width: 92%;
+    padding: 2rem 1.5rem;
+    border-radius: 24px;
+  }
+
+  #close-modal {
+    top: 14px;
+    right: 20px;
+    font-size: 2.2rem;
+  }
+
+  .modal-header {
+    height: 85px;
+    margin-bottom: 1.5rem;
+  }
+
+  #game-modal-logo {
+    max-width: 85%;
+    max-height: 85px;
+  }
+
+  .media-img {
+    border-radius: 12px;
+  }
+
+  .play-button {
+    width: 200px;
+    height: 50px;
+    font-size: 1.2rem;
   }
 
   footer {
