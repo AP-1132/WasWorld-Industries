@@ -71,7 +71,7 @@ document.querySelectorAll(".game-card").forEach((card) => {
       .join(""); // set the description innerHTML to the generated description HTML
 
     if (game.credits?.length) {
-      // check if the game has credits, if so, create li elements for each credit
+      // check if the game has development credits, if so, create li elements for each credit
       creditsElements.style.display = "block";
       creditsElements.innerHTML = game.credits
         .map((c) => `<li><strong>${c.name}</strong> - ${c.role}</li>`)
@@ -79,6 +79,13 @@ document.querySelectorAll(".game-card").forEach((card) => {
     } else {
       creditsElements.style.display = "none";
       creditsElements.innerHTML = "";
+    }
+
+    if (game.status === "inDevelopment") {
+      //check whether game is live or in development, and changes play button text accordingly
+      document.getElementById("modal-play-btn").innerText = "LEARN MORE";
+    } else {
+      document.getElementById("modal-play-btn").innerText = "PLAY NOW";
     }
 
     modal.showModal();

@@ -1,4 +1,4 @@
-//this contains the data for the games on the website, including title, logo, screenshots, description, credits, and play link. this data is used to populate the game modal when a game is clicked on the homepage.
+//this contains the data for the games on the website, including title, logo, screenshots, description, credits, and play link, and game status (live, inDevelopment). this data is used to populate the game modal when a game is clicked on the homepage.
 
 //games can have a youtube video id, which will be embedded in the modal, or screenshots, which will be displayed in the modal. if a game has both, the youtube video will be displayed first, followed by the screenshots.
 
@@ -26,6 +26,7 @@ const gameData = {
       { name: "Samuel Barks", role: "Game Designer" },
     ],
     playLink: "https://wasworldindustries.itch.io/ghools-gunkheads",
+    status: "live",
   },
   cornpopper: {
     title: "The Corn Popper",
@@ -53,6 +54,7 @@ const gameData = {
       { name: "Regan Pope", role: "3D Artist" },
     ],
     playLink: "https://wasworldindustries.itch.io/the-corn-popper",
+    status: "live",
   },
   travellinSweet: {
     title: "travellin' sweet",
@@ -62,6 +64,7 @@ const gameData = {
       "travellin' sweet is a 2D action adventure that follows the coming of age of a group of young adults making their way through a grungy, Y2K, near-future cityscape. You'll perform wicked skate tricks, meet wacky characters, and explore a strange world in this experience you won't soon forget.",
     ],
     playLink: "https://wasworldindustries.itch.io/travellin-sweet",
+    status: "inDevelopment",
   },
   handsOfFake: {
     title: "Hands of Fake",
@@ -85,6 +88,7 @@ const gameData = {
       { name: "Zach Dicken", role: "Programmer" },
     ],
     playLink: "https://wasworldindustries.itch.io/hands-of-fake",
+    status: "live",
   },
   spaceGummyBears: {
     title:
@@ -108,6 +112,7 @@ const gameData = {
       { name: "Hootan Ghaffarisaravai", role: "Theme Composer" },
     ],
     playLink: "https://wasworldindustries.itch.io/love-and-gummy-bears",
+    status: "live",
   },
 };
 
